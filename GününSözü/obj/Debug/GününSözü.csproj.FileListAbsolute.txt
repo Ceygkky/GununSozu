@@ -1,0 +1,11 @@
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\bin\Debug\GününSözü.exe.config
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\bin\Debug\GününSözü.exe
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\bin\Debug\GününSözü.pdb
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.csproj.AssemblyReference.cache
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.Form1.resources
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.Properties.Resources.resources
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.csproj.GenerateResource.cache
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.csproj.CoreCompileInputs.cache
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.exe
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.pdb
+C:\Users\ceygo\source\repos\GününSözü\GününSözü\obj\Debug\GününSözü.exe.config
